@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>コンピュータシステム 確認問題集１</title>
+<style>
+    body {
+        font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+    }
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 10px;
+    }
+    h2 {
+        background-color: #ecf0f1;
+        padding: 10px 15px;
+        border-left: 5px solid #3498db;
+        color: #2980b9;
+        margin-top: 40px;
+    }
+    .question-block {
+        margin-bottom: 25px;
+        padding: 15px;
+        border: 1px solid #e0e0e0;
+        border-radius: 5px;
+        background-color: #fafafa;
+    }
+    .question-text {
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .options {
+        list-style-type: none;
+        padding-left: 0;
+    }
+    .options li {
+        margin-bottom: 8px;
+    }
+    label {
+        cursor: pointer;
+        display: flex;
+        align-items: baseline;
+    }
+    input[type="radio"] {
+        margin-right: 10px;
+    }
+    .explanation {
+        margin-top: 15px;
+        padding: 12px;
+        border-radius: 5px;
+        font-size: 0.95em;
+        display: none;
+    }
+    .correct-ans {
+        background-color: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+    }
+    .wrong-ans {
+        background-color: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+    }
+    .btn-check {
+        display: block;
+        width: 100%;
+        padding: 15px;
+        font-size: 1.2em;
+        font-weight: bold;
+        color: #fff;
+        background-color: #3498db;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 40px;
+        transition: background-color 0.3s;
+    }
+    .btn-check:hover {
+        background-color: #2980b9;
+    }
+    .text-answer {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      font-size: 1.1rem;
+      font-family: Consolas, "Courier New", monospace;
+      resize: vertical;
+    }
+
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>確認問題集(コンピュータシステム)</h1>
+    <form id="quiz-form">
+
+        <!--  -->
+        <section>
+            <h2>4択問題</h2>
+            <div class="question-block">
+                <div class="question-text">1. コンピュータの基本的な役割はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_1" value="1"> 発電する</label></li>
+                    <li><label><input type="radio" name="q01_1" value="2"> 情報を処理する</label></li>
+                    <li><label><input type="radio" name="q01_1" value="3"> 水を供給する</label></li>
+                    <li><label><input type="radio" name="q01_1" value="4"> 建物を建設する</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">2. コンピュータ内部で扱われる文字や画像は何で表現されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_2" value="1"> アルファベットのみ</label></li>
+                    <li><label><input type="radio" name="q01_2" value="2"> 10進数のみ</label></li>
+                    <li><label><input type="radio" name="q01_2" value="3"> 0と1</label></li>
+                    <li><label><input type="radio" name="q01_2" value="4"> 漢字のみ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">3. スマートフォンは何に分類されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_3" value="1"> コンピュータの一種</label></li>
+                    <li><label><input type="radio" name="q01_3" value="2"> 通信機器のみ</label></li>
+                    <li><label><input type="radio" name="q01_3" value="3"> 入力装置</label></li>
+                    <li><label><input type="radio" name="q01_3" value="4"> 出力装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">4. コンピュータが得意なことはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_4" value="1"> 正確な繰り返し処理</label></li>
+                    <li><label><input type="radio" name="q01_4" value="2"> 感情判断</label></li>
+                    <li><label><input type="radio" name="q01_4" value="3"> 直観的判断</label></li>
+                    <li><label><input type="radio" name="q01_4" value="4"> 空想</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">5. コンピュータが扱う数値や文字のまとまりを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_5" value="1"> ファイル</label></li>
+                    <li><label><input type="radio" name="q01_5" value="2"> 情報</label></li>
+                    <li><label><input type="radio" name="q01_5" value="3"> データ</label></li>
+                    <li><label><input type="radio" name="q01_5" value="4"> 文書</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">6. 出力装置はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_6" value="1"> キーボード</label></li>
+                    <li><label><input type="radio" name="q01_6" value="2"> モニタ</label></li>
+                    <li><label><input type="radio" name="q01_6" value="3"> プリンタ</label></li>
+                    <li><label><input type="radio" name="q01_6" value="4"> スピーカー</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">7. 入力装置はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_7" value="1"> キーボード</label></li>
+                    <li><label><input type="radio" name="q01_7" value="2"> プリンタ</label></li>
+                    <li><label><input type="radio" name="q01_7" value="3"> モニタ</label></li>
+                    <li><label><input type="radio" name="q01_7" value="4"> スピーカー</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">8. スキャナは何装置ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_8" value="1"> 出力装置</label></li>
+                    <li><label><input type="radio" name="q01_8" value="2"> 入力装置</label></li>
+                    <li><label><input type="radio" name="q01_8" value="3"> 記憶装置</label></li>
+                    <li><label><input type="radio" name="q01_8" value="4"> 制御装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">9. プリンタは何装置ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_9" value="1"> 記憶装置</label></li>
+                    <li><label><input type="radio" name="q01_9" value="2"> 入力装置</label></li>
+                    <li><label><input type="radio" name="q01_9" value="3"> 制御装置</label></li>
+                    <li><label><input type="radio" name="q01_9" value="4"> 出力装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">10. CPU・メモリ・入出力装置を基本とする方式はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_10" value="1"> ノイマン型</label></li>
+                    <li><label><input type="radio" name="q01_10" value="2"> クラウド型</label></li>
+                    <li><label><input type="radio" name="q01_10" value="3"> AI型</label></li>
+                    <li><label><input type="radio" name="q01_10" value="4"> インターネット型</label></li>
+
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">11. 補助記憶装置はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_11" value="1"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_11" value="2"> レジスタ</label></li>
+                    <li><label><input type="radio" name="q01_11" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_11" value="4"> キャッシュメモリ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">12. データを長期間保存する装置はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_12" value="1"> HDD</label></li>
+                    <li><label><input type="radio" name="q01_12" value="2"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_12" value="3"> レジスタ</label></li>
+                    <li><label><input type="radio" name="q01_12" value="4"> キャッシュ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">13. ソフトウェアとは何ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_13" value="1"> 機械部品</label></li>
+                    <li><label><input type="radio" name="q01_13" value="2"> プログラムの総称</label></li>
+                    <li><label><input type="radio" name="q01_13" value="3"> 電源装置</label></li>
+                    <li><label><input type="radio" name="q01_13" value="4"> 通信回線</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">14. アプリケーションソフトウェアはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_14" value="1"> Excel</label></li>
+                    <li><label><input type="radio" name="q01_14" value="2"> Linux</label></li>
+                    <li><label><input type="radio" name="q01_14" value="3"> Android</label></li>
+                    <li><label><input type="radio" name="q01_14" value="4"> Windows</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">15. 表計算ソフトはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_15" value="1"> Word</label></li>
+                    <li><label><input type="radio" name="q01_15" value="2"> Excel</label></li>
+                    <li><label><input type="radio" name="q01_15" value="3"> Edge</label></li>
+                    <li><label><input type="radio" name="q01_15" value="4"> Chrome</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">16. 文書作成ソフトはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_16" value="1"> Access</label></li>
+                    <li><label><input type="radio" name="q01_16" value="2"> Excel</label></li>
+                    <li><label><input type="radio" name="q01_16" value="3"> Word</label></li>
+                    <li><label><input type="radio" name="q01_16" value="4"> Linux</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">17. ブラウザに分類されるものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_17" value="1"> Chrome</label></li>
+                    <li><label><input type="radio" name="q01_17" value="2"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_17" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_17" value="4"> CPU</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">18. OSの上で動作するソフトウェアはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_18" value="1"> アプリケーションソフト</label></li>
+                    <li><label><input type="radio" name="q01_18" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_18" value="3"> メモリ</label></li>
+                    <li><label><input type="radio" name="q01_18" value="4"> HDD</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">19. 世界初の電子式コンピュータとして有名なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_19" value="1"> Linux</label></li>
+                    <li><label><input type="radio" name="q01_19" value="2"> Windows</label></li>
+                    <li><label><input type="radio" name="q01_19" value="3"> ENIAC</label></li>
+                    <li><label><input type="radio" name="q01_19" value="4"> Macintosh</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">20. 初期のコンピュータで利用された部品はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_20" value="1"> IC</label></li>
+                    <li><label><input type="radio" name="q01_20" value="2"> 真空管</label></li>
+                    <li><label><input type="radio" name="q01_20" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_20" value="4"> USB</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">21. 真空管の次に広く利用された電子部品はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_21" value="1"> トランジスタ</label></li>
+                    <li><label><input type="radio" name="q01_21" value="2"> DVD</label></li>
+                    <li><label><input type="radio" name="q01_21" value="3"> USB</label></li>
+                    <li><label><input type="radio" name="q01_21" value="4"> SSD</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">22. ICの正式名称はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_22" value="1"> 国際通信</label></li>
+                    <li><label><input type="radio" name="q01_22" value="2"> 集積回路</label></li>
+                    <li><label><input type="radio" name="q01_22" value="3"> 情報計算</label></li>
+                    <li><label><input type="radio" name="q01_22" value="4"> 入力回路</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">23. 現代コンピュータの基本方式を提案した人物は誰ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_23" value="1"> ニュートン</label></li>
+                    <li><label><input type="radio" name="q01_23" value="2"> エジソン</label></li>
+                    <li><label><input type="radio" name="q01_23" value="3"> パスカル</label></li>
+                    <li><label><input type="radio" name="q01_23" value="4"> フォン・ノイマン</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">24. 情報社会の発展に大きく貢献した機器はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_24" value="1"> パソコン</label></li>
+                    <li><label><input type="radio" name="q01_24" value="2"> タイプライタ</label></li>
+                    <li><label><input type="radio" name="q01_24" value="3"> そろばん</label></li>
+                    <li><label><input type="radio" name="q01_24" value="4"> 電話帳</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">25. CPUの正式名称はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_25" value="1"> Central Processing Unit</label></li>
+                    <li><label><input type="radio" name="q01_25" value="2"> Central Print Unit</label></li>
+                    <li><label><input type="radio" name="q01_25" value="3"> Computer Program Unit</label></li>
+                    <li><label><input type="radio" name="q01_25" value="4"> Control Process Unit</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">26. CPUの主な役割はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_26" value="1"> 演算と制御</label></li>
+                    <li><label><input type="radio" name="q01_26" value="2"> 保存のみ</label></li>
+                    <li><label><input type="radio" name="q01_26" value="3"> 印刷のみ</label></li>
+                    <li><label><input type="radio" name="q01_26" value="4"> 通信のみ</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">27. CPU内部で計算を行う部分はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_27" value="1"> ALU</label></li>
+                    <li><label><input type="radio" name="q01_27" value="2"> HDD</label></li>
+                    <li><label><input type="radio" name="q01_27" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_27" value="4"> ROM</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">28. CPUが命令を解釈する機能はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_28" value="1"> 入力機能</label></li>
+                    <li><label><input type="radio" name="q01_28" value="2"> 制御機能</label></li>
+                    <li><label><input type="radio" name="q01_28" value="3"> 保存機能</label></li>
+                    <li><label><input type="radio" name="q01_28" value="4"> 出力機能</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">29. CPU内部の高速記憶領域はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_29" value="1"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_29" value="2"> HDD</label></li>
+                    <li><label><input type="radio" name="q01_29" value="3"> レジスタ</label></li>
+                    <li><label><input type="radio" name="q01_29" value="4"> DVD</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">30. CPU性能を表す単位として使われるものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_30" value="1"> kg</label></li>
+                    <li><label><input type="radio" name="q01_30" value="2"> Hz</label></li>
+                    <li><label><input type="radio" name="q01_30" value="3"> L</label></li>
+                    <li><label><input type="radio" name="q01_30" value="4"> mc</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">31. 複数の処理を効率よく行うCPUの要素はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_31" value="1"> コア</label></li>
+                    <li><label><input type="radio" name="q01_31" value="2"> マウス</label></li>
+                    <li><label><input type="radio" name="q01_31" value="3"> LAN</label></li>
+                    <li><label><input type="radio" name="q01_31" value="4"> モニタ</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">32. 主記憶装置として使われるものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_32" value="1"> HDD</label></li>
+                    <li><label><input type="radio" name="q01_32" value="2"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_32" value="3"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_32" value="4"> DVD</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">33. RAMの特徴はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_33" value="1"> 揮発性</label></li>
+                    <li><label><input type="radio" name="q01_33" value="2"> 不揮発性</label></li>
+                    <li><label><input type="radio" name="q01_33" value="3"> 出力装置</label></li>
+                    <li><label><input type="radio" name="q01_33" value="4"> 入力装置</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">34. ROMの正式名称はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_34" value="1"> Read Only Memory</label></li>
+                    <li><label><input type="radio" name="q01_34" value="2"> Random Open Memory</label></li>
+                    <li><label><input type="radio" name="q01_34" value="3"> Read Open Memory</label></li>
+                    <li><label><input type="radio" name="q01_34" value="4"> Random Only Memory</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">35. CPUの近くにある高速メモリはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_35" value="1"> HDD</label></li>
+                    <li><label><input type="radio" name="q01_35" value="2"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_35" value="3"> DVD</label></li>
+                    <li><label><input type="radio" name="q01_35" value="4"> キャッシュメモリ</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">36. メモリ容量の単位はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_36" value="1"> メートル</label></li>
+                    <li><label><input type="radio" name="q01_36" value="2"> バイト</label></li>
+                    <li><label><input type="radio" name="q01_36" value="3"> キログラム</label></li>
+                    <li><label><input type="radio" name="q01_36" value="4"> リットル</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">37. 1KBは一般に何バイトですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_37" value="1"> 100</label></li>
+                    <li><label><input type="radio" name="q01_37" value="2"> 500</label></li>
+                    <li><label><input type="radio" name="q01_37" value="3"> 1024</label></li>
+                    <li><label><input type="radio" name="q01_37" value="4"> 2048</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">38. Windowsは何に分類されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_38" value="1"> アプリケーションソフト</label></li>
+                    <li><label><input type="radio" name="q01_38" value="2"> ブラウザ</label></li>
+                    <li><label><input type="radio" name="q01_38" value="3"> OS</label></li>
+                    <li><label><input type="radio" name="q01_38" value="4"> メモリ</label></li>
+                </ul>
+            </div>
+             <div class="question-block">
+                <div class="question-text">39. Linuxは何に分類されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_39" value="1"> OS</label></li>
+                    <li><label><input type="radio" name="q01_39" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_39" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_39" value="4"> モニタ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">40. OSの役割として正しいものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_40" value="1"> 発電</label></li>
+                    <li><label><input type="radio" name="q01_40" value="2"> ハードウェア管理</label></li>
+                    <li><label><input type="radio" name="q01_40" value="3"> 印刷</label></li>
+                    <li><label><input type="radio" name="q01_40" value="4"> 建築</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">41. スマートフォン向けOSとして有名なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_41" value="1"> Android</label></li>
+                    <li><label><input type="radio" name="q01_41" value="2"> Excel</label></li>
+                    <li><label><input type="radio" name="q01_41" value="3"> Word</label></li>
+                    <li><label><input type="radio" name="q01_41" value="4"> Access</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">42. OSの別名はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_42" value="1"> 基本ソフトウェア</label></li>
+                    <li><label><input type="radio" name="q01_42" value="2"> 記憶装置</label></li>
+                    <li><label><input type="radio" name="q01_42" value="3"> 周辺機器</label></li>
+                    <li><label><input type="radio" name="q01_42" value="4"> 出力装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">43. プログラムとは何ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_43" value="1"> 命令の集まり</label></li>
+                    <li><label><input type="radio" name="q01_43" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_43" value="3"> SSD</label></li>
+                    <li><label><input type="radio" name="q01_43" value="4"> モニタ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">44. プログラムを作成する人はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_44" value="1"> プログラマ</label></li>
+                    <li><label><input type="radio" name="q01_44" value="2"> 利用者</label></li>
+                    <li><label><input type="radio" name="q01_44" value="3"> 教員</label></li>
+                    <li><label><input type="radio" name="q01_44" value="4"> 営業担当</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">45. プログラムの誤りを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_45" value="1"> バグ</label></li>
+                    <li><label><input type="radio" name="q01_45" value="2"> ウイルス</label></li>
+                    <li><label><input type="radio" name="q01_45" value="3"> データ</label></li>
+                    <li><label><input type="radio" name="q01_45" value="4"> ビット</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">46. プログラムを実行することを何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_46" value="1"> 実行</label></li>
+                    <li><label><input type="radio" name="q01_46" value="2"> 実行</label></li>
+                    <li><label><input type="radio" name="q01_46" value="3"> 印刷</label></li>
+                    <li><label><input type="radio" name="q01_46" value="4"> 削除</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">47. 最小の情報単位はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_47" value="1"> MB</label></li>
+                    <li><label><input type="radio" name="q01_47" value="2"> GB</label></li>
+                    <li><label><input type="radio" name="q01_47" value="3"> ビット</label></li>
+                    <li><label><input type="radio" name="q01_47" value="4"> KB</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">48. 8ビットは何といいますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_48" value="1"> 1バイト</label></li>
+                    <li><label><input type="radio" name="q01_48" value="2"> 1キロ</label></li>
+                    <li><label><input type="radio" name="q01_48" value="3"> 1メガ</label></li>
+                    <li><label><input type="radio" name="q01_48" value="4"> 1ギガ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">49. 画像や文字も内部的には何で表現されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_49" value="1"> 色</label></li>
+                    <li><label><input type="radio" name="q01_49" value="2"> 記号</label></li>
+                    <li><label><input type="radio" name="q01_49" value="3"> 音</label></li>
+                    <li><label><input type="radio" name="q01_49" value="4"> 0と1</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">50. 10進数の「5」を2進数で表すとどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_50" value="1"> 101</label></li>
+                    <li><label><input type="radio" name="q01_50" value="2"> 100</label></li>
+                    <li><label><input type="radio" name="q01_50" value="3"> 111</label></li>
+                    <li><label><input type="radio" name="q01_50" value="4"> 110</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">51. インターネットとは何ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_51" value="1"> 世界中のネットワークを結んだ仕組み</label></li>
+                    <li><label><input type="radio" name="q01_51" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_51" value="3"> OS</label></li>
+                    <li><label><input type="radio" name="q01_51" value="4"> メモリ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">52. Webページを見るために使用するソフトはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_52" value="1"> ブラウザ</label></li>
+                    <li><label><input type="radio" name="q01_52" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_52" value="3"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_52" value="4"> SSD</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">53. 電子メールを表すものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_53" value="1"> SNS</label></li>
+                    <li><label><input type="radio" name="q01_53" value="2"> メール</label></li>
+                    <li><label><input type="radio" name="q01_53" value="3"> URL</label></li>
+                    <li><label><input type="radio" name="q01_53" value="4"> CPU</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">54. ホームページの場所を表すものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_54" value="1"> RAM</label></li>
+                    <li><label><input type="radio" name="q01_54" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_54" value="3"> URL</label></li>
+                    <li><label><input type="radio" name="q01_54" value="4"> ROM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">55. 学校や家庭で使われる小規模ネットワークはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_55" value="1"> LAN</label></li>
+                    <li><label><input type="radio" name="q01_55" value="2"> ENIAC</label></li>
+                    <li><label><input type="radio" name="q01_55" value="3"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_55" value="4"> SSD</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">56. コンピュータウイルス対策として適切なのはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_56" value="1"> 不審なファイルを開く</label></li>
+                    <li><label><input type="radio" name="q01_56" value="2"> パスワードを公開する</label></li>
+                    <li><label><input type="radio" name="q01_56" value="3"> ウイルス対策ソフトを利用する</label></li>
+                    <li><label><input type="radio" name="q01_56" value="4"> OSを更新しない</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">57. 他人に知られてはいけないものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_57" value="1"> パスワード</label></li>
+                    <li><label><input type="radio" name="q01_57" value="2"> アプリ名</label></li>
+                    <li><label><input type="radio" name="q01_57" value="3"> モニタ</label></li>
+                    <li><label><input type="radio" name="q01_57" value="4"> キーボード</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">58. 偽サイトへ誘導して情報を盗む手口はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_58" value="1"> フィッシング</label></li>
+                    <li><label><input type="radio" name="q01_58" value="2"> バックアップ</label></li>
+                    <li><label><input type="radio" name="q01_58" value="3"> 圧縮</label></li>
+                    <li><label><input type="radio" name="q01_58" value="4"> 暗号化</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">59. 重要なデータを守るために行うことはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_59" value="1"> 削除</label></li>
+                    <li><label><input type="radio" name="q01_59" value="2"> バックアップ</label></li>
+                    <li><label><input type="radio" name="q01_59" value="3"> 印刷</label></li>
+                    <li><label><input type="radio" name="q01_59" value="4"> 閲覧</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">60. OSの更新を行う主な目的はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_60" value="1"> セキュリティ向上</label></li>
+                    <li><label><input type="radio" name="q01_60" value="2"> 電力節約のみ</label></li>
+                    <li><label><input type="radio" name="q01_60" value="3"> 印刷速度向上のみ</label></li>
+                    <li><label><input type="radio" name="q01_60" value="4"> 色変更のみ</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">61. AIとは何ですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_61" value="1"> 人工知能</label></li>
+                    <li><label><input type="radio" name="q01_61" value="2"> 補助記憶装置</label></li>
+                    <li><label><input type="radio" name="q01_61" value="3"> 入力装置</label></li>
+                    <li><label><input type="radio" name="q01_61" value="4"> 出力装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">62. 動運転技術で活用されるのはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_62" value="1"> AI</label></li>
+                    <li><label><input type="radio" name="q01_62" value="2"> キーボード</label></li>
+                    <li><label><input type="radio" name="q01_62" value="3"> DVD</label></li>
+                    <li><label><input type="radio" name="q01_62" value="4"> マウス</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">63. IoTが意味するものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_63" value="1"> モノのインターネット</label></li>
+                    <li><label><input type="radio" name="q01_63" value="2"> 高速</label></li>
+                    <li><label><input type="radio" name="q01_63" value="3"> 新しいOS</label></li>
+                    <li><label><input type="radio" name="q01_63" value="4"> 主記憶装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">64. 今後期待される技術はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_64" value="1"> AI</label></li>
+                    <li><label><input type="radio" name="q01_64" value="2"> 量子コンピュータ</label></li>
+                    <li><label><input type="radio" name="q01_64" value="3"> IoT</label></li>
+                    <li><label><input type="radio" name="q01_64" value="4"> すべて正しい</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">65. 量子コンピュータの特徴として正しいものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_65" value="1"> OSが不要</label></li>
+                    <li><label><input type="radio" name="q01_65" value="2"> 紙で動く</label></li>
+                    <li><label><input type="radio" name="q01_65" value="3"> 電気を使わない</label></li>
+                    <li><label><input type="radio" name="q01_65" value="4"> 特定の計算を高速化できる</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">66. コンピュータ内部の作業場所となる装置はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_66" value="1"> スキャナ</label></li>
+                    <li><label><input type="radio" name="q01_66" value="2"> プリンタ</label></li>
+                    <li><label><input type="radio" name="q01_66" value="3"> モニタ</label></li>
+                    <li><label><input type="radio" name="q01_66" value="4"> RAM</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">67. CPUが命令を取り出す場所はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_67" value="1"> モニタ</label></li>
+                    <li><label><input type="radio" name="q01_67" value="2"> マウス</label></li>
+                    <li><label><input type="radio" name="q01_67" value="3"> メモリ</label></li>
+                    <li><label><input type="radio" name="q01_67" value="4"> LAN</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">68. ゲーム機は何に分類されますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_68" value="1"> 入力装置</label></li>
+                    <li><label><input type="radio" name="q01_68" value="2"> コンピュータの一種</label></li>
+                    <li><label><input type="radio" name="q01_68" value="3"> 出力装置</label></li>
+                    <li><label><input type="radio" name="q01_68" value="4"> OS</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">69. アプリケーションソフトを動作させるために必要なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_69" value="1"> OS</label></li>
+                    <li><label><input type="radio" name="q01_69" value="2"> 紙</label></li>
+                    <li><label><input type="radio" name="q01_69" value="3"> インク</label></li>
+                    <li><label><input type="radio" name="q01_69" value="4"> 電話帳</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">70. SSDとHDDの共通点はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_70" value="1"> 補助記憶装置</label></li>
+                    <li><label><input type="radio" name="q01_70" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_70" value="3"> OS</label></li>
+                    <li><label><input type="radio" name="q01_70" value="4"> 入力装置</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">71. CPUとメモリの関係として正しいものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_71" value="1"> 無関係</label></li>
+                    <li><label><input type="radio" name="q01_71" value="2"> 連携して動作する</label></li>
+                    <li><label><input type="radio" name="q01_71" value="3"> 同じ装置</label></li>
+                    <li><label><input type="radio" name="q01_71" value="4"> 片方だけで十分</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">72. コンピュータの処理の流れはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_72" value="1"> 出力→入力→処理</label></li>
+                    <li><label><input type="radio" name="q01_72" value="2"> 入力→処理→出力</label></li>
+                    <li><label><input type="radio" name="q01_72" value="3"> 保存→入力→削除</label></li>
+                    <li><label><input type="radio" name="q01_72" value="4"> 印刷→入力→保存</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">73. データを守るために重要なものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_73" value="1"> バックアップ</label></li>
+                    <li><label><input type="radio" name="q01_73" value="2"> 削除</label></li>
+                    <li><label><input type="radio" name="q01_73" value="3"> 放置</label></li>
+                    <li><label><input type="radio" name="q01_73" value="4"> 公開</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">74. 現在最も広く使われているパソコン用OSの一つはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_74" value="1"> IC</label></li>
+                    <li><label><input type="radio" name="q01_74" value="2"> ENIAC</label></li>
+                    <li><label><input type="radio" name="q01_74" value="3"> Windows</label></li>
+                    <li><label><input type="radio" name="q01_74" value="4"> RAM</label></li>
+                </ul>
+            </div><div class="question-block">
+                <div class="question-text">75. コンピュータの性能向上に大きく貢献したものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_75" value="1"> インク</label></li>
+                    <li><label><input type="radio" name="q01_75" value="2"> 歯車</label></li>
+                    <li><label><input type="radio" name="q01_75" value="3"> 紙</label></li>
+                    <li><label><input type="radio" name="q01_75" value="4"> ICとLSI</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">76. レジスタはどこにありますか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_76" value="1"> CPU内部</label></li>
+                    <li><label><input type="radio" name="q01_76" value="2"> モニタ内部</label></li>
+                    <li><label><input type="radio" name="q01_76" value="3"> HDD内部</label></li>
+                    <li><label><input type="radio" name="q01_76" value="4"> LAN内部</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">77. RAMの正式名称はどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_77" value="1"> Random Access Memory</label></li>
+                    <li><label><input type="radio" name="q01_77" value="2"> Read Access Memory</label></li>
+                    <li><label><input type="radio" name="q01_77" value="3"> Random Area Memory</label></li>
+                    <li><label><input type="radio" name="q01_77" value="4"> Read Area Memory</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">78. 利用者が直接使うソフトウェアはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_78" value="1"> IC</label></li>
+                    <li><label><input type="radio" name="q01_78" value="2"> CPU</label></li>
+                    <li><label><input type="radio" name="q01_78" value="3"> メモリ</label></li>
+                    <li><label><input type="radio" name="q01_78" value="4"> アプリケーションソフト</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">79. 情報漏えい対策として適切なのはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_79" value="1"> パスワードを公開する</label></li>
+                    <li><label><input type="radio" name="q01_79" value="2"> 強力なパスワードを使う</label></li>
+                    <li><label><input type="radio" name="q01_79" value="3"> 同じパスワードを共有する</label></li>
+                    <li><label><input type="radio" name="q01_79" value="4"> 更新をしない</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">80. 未来のコンピュータ技術として注目されているものはどれですか？単一選択.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_80" value="1"> AI</label></li>
+                    <li><label><input type="radio" name="q01_80" value="2"> IoT</label></li>
+                    <li><label><input type="radio" name="q01_80" value="3"> 量子コンピュータ</label></li>
+                    <li><label><input type="radio" name="q01_80" value="4"> すべて正しい</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">81. CPUはコンピュータの頭脳と呼ばれる。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_81" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_81" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">82. Windowsはアプリケーションソフトウェアである。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_82" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_82" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">83. RAMは電源を切ると内容が消える。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_83" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_83" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">84. キーボードは出力装置である。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_84" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_84" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">85. Excelは表計算ソフトである。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_85" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_85" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">86. スマートフォンはコンピュータの一種である。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_86" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_86" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">87. OSはハードウェアを管理する。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_87" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_87" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">88. SSDは主記憶装置である。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_88" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_88" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">89. コンピュータ内部では0と1で情報を表現する。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_89" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_89" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">90. プリンタは入力装置である。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_90" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_90" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">91. インターネット上に危険なサイトは存在しない。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_91" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_91" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">92. 真空管は初期のコンピュータで利用された。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_92" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_92" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">93. CPUは計算だけでなく制御も行う。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_93" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_93" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">94. LinuxはOSの一種である。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_94" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_94" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">95. ウイルス対策ソフトはセキュリティ対策の一つである。〇✕問題.</div>
+                <ul class="options">
+                    <li><label><input type="radio" name="q01_95" value="1"> 〇</label></li>
+                    <li><label><input type="radio" name="q01_95" value="2"> ✕</label></li>
+                </ul>
+            </div>
+            <div class="question-block">
+                <div class="question-text">96. コンピュータの頭脳と呼ばれる装置を答えなさい。記述問題.</div>
+                <textarea name="q01_96" class="text-answer" rows="3" placeholder="ここに入力してください"></textarea>
+            </div>
+            <div class="question-block">
+                <div class="question-text">97. 0と1だけを使用して数値や文字を表現する方式を何といいますか？単一選択.</div>
+                <textarea name="q01_97" class="text-answer" rows="3" placeholder="ここに入力してください"></textarea>
+            </div>
+            <div class="question-block">
+                <div class="question-text">98. WindowsやLinuxをまとめて何といいますか？記述問題.</div>
+                <textarea name="q01_98" class="text-answer" rows="3" placeholder="ここに入力してください"></textarea>
+            </div>
+            <div class="question-block">
+                <div class="question-text">99. 利用者が目的に応じて使用するソフトウェアを何というか。記述問題.</div>
+                <textarea name="q01_99" class="text-answer" rows="3" placeholder="ここに入力してください"></textarea>
+            </div>
+            <div class="question-block">
+                <div class="question-text">100. OSの役割を答えなさい。記述問題.</div>
+                <textarea name="q01_100" class="text-answer" rows="3" placeholder="ここに入力してください"></textarea>
+            </div>
+        </section>
+
+
+        <!-- 答え合わせボタン -->
+        <button type="button" id="btn-check" class="btn-check">答え合わせ</button>
+
+    </form>
+</div>
+
+<script>
+    const answerData = {
+        // ９－０１
+        "q01_1": { correct: "2", explanation: "" },
+        "q01_2": { correct: "3", explanation: "" },
+        "q01_3": { correct: "1", explanation: "" },
+        "q01_4": { correct: "1", explanation: "" },
+        "q01_5": { correct: "3", explanation: "" },
+        "q01_6": { correct: "3", explanation: "" },
+        "q01_7": { correct: "1", explanation: "" },
+        "q01_8": { correct: "2", explanation: "" },
+        "q01_9": { correct: "4", explanation: "" },
+        "q01_10": { correct: "1", explanation: "" },
+        "q01_11": { correct: "3", explanation: "" },
+        "q01_12": { correct: "1", explanation: "" },
+        "q01_13": { correct: "2", explanation: "" },
+        "q01_14": { correct: "1", explanation: "" },
+        "q01_15": { correct: "2", explanation: "" },
+        "q01_16": { correct: "3", explanation: "" },
+        "q01_17": { correct: "1", explanation: "" },
+        "q01_18": { correct: "1", explanation: "" },
+        "q01_19": { correct: "3", explanation: "" },
+        "q01_20": { correct: "2", explanation: "" },
+        "q01_21": { correct: "1", explanation: "" },
+        "q01_22": { correct: "2", explanation: "" },
+        "q01_23": { correct: "4", explanation: "" },
+        "q01_24": { correct: "1", explanation: "" },
+        "q01_25": { correct: "1", explanation: "" },
+        "q01_26": { correct: "1", explanation: "" },
+        "q01_27": { correct: "1", explanation: "" },
+        "q01_28": { correct: "2", explanation: "" },
+        "q01_29": { correct: "3", explanation: "" },
+        "q01_30": { correct: "2", explanation: "" },
+        "q01_31": { correct: "1", explanation: "" },
+        "q01_32": { correct: "3", explanation: "" },
+        "q01_33": { correct: "1", explanation: "" },
+        "q01_34": { correct: "1", explanation: "" },
+        "q01_35": { correct: "4", explanation: "" },
+        "q01_36": { correct: "2", explanation: "" },
+        "q01_37": { correct: "3", explanation: "" },
+        "q01_38": { correct: "3", explanation: "" },
+        "q01_39": { correct: "1", explanation: "" },
+        "q01_40": { correct: "2", explanation: "" },
+        "q01_41": { correct: "1", explanation: "" },
+        "q01_42": { correct: "1", explanation: "" },
+        "q01_43": { correct: "1", explanation: "" },
+        "q01_44": { correct: "1", explanation: "" },
+        "q01_45": { correct: "1", explanation: "" },
+        "q01_46": { correct: "1", explanation: "" },
+        "q01_47": { correct: "3", explanation: "" },
+        "q01_48": { correct: "1", explanation: "" },
+        "q01_49": { correct: "4", explanation: "" },
+        "q01_50": { correct: "1", explanation: "" },
+        "q01_51": { correct: "1", explanation: "" },
+        "q01_52": { correct: "1", explanation: "" },
+        "q01_53": { correct: "2", explanation: "" },
+        "q01_54": { correct: "3", explanation: "" },
+        "q01_55": { correct: "1", explanation: "" },
+        "q01_56": { correct: "3", explanation: "" },
+        "q01_57": { correct: "1", explanation: "" },
+        "q01_58": { correct: "1", explanation: "" },
+        "q01_59": { correct: "2", explanation: "" },
+        "q01_60": { correct: "1", explanation: "" },
+        "q01_61": { correct: "1", explanation: "" },
+        "q01_62": { correct: "1", explanation: "" },
+        "q01_63": { correct: "1", explanation: "" },
+        "q01_64": { correct: "4", explanation: "" },
+        "q01_65": { correct: "4", explanation: "" },
+        "q01_66": { correct: "4", explanation: "" },
+        "q01_67": { correct: "3", explanation: "" },
+        "q01_68": { correct: "2", explanation: "" },
+        "q01_69": { correct: "1", explanation: "" },
+        "q01_70": { correct: "1", explanation: "" },
+        "q01_71": { correct: "2", explanation: "" },
+        "q01_72": { correct: "2", explanation: "" },
+        "q01_73": { correct: "1", explanation: "" },
+        "q01_74": { correct: "3", explanation: "" },
+        "q01_75": { correct: "4", explanation: "" },
+        "q01_76": { correct: "1", explanation: "" },
+        "q01_77": { correct: "1", explanation: "" },
+        "q01_78": { correct: "4", explanation: "" },
+        "q01_79": { correct: "2", explanation: "" },
+        "q01_80": { correct: "4", explanation: "" },
+        "q01_81": { correct: "1", explanation: "" },
+        "q01_82": { correct: "2", explanation: "" },
+        "q01_83": { correct: "1", explanation: "" },
+        "q01_84": { correct: "2", explanation: "" },
+        "q01_85": { correct: "1", explanation: "" },
+        "q01_86": { correct: "1", explanation: "" },
+        "q01_87": { correct: "1", explanation: "" },
+        "q01_88": { correct: "2", explanation: "" },
+        "q01_89": { correct: "1", explanation: "" },
+        "q01_90": { correct: "2", explanation: "" },
+        "q01_91": { correct: "2", explanation: "" },
+        "q01_92": { correct: "1", explanation: "" },
+        "q01_93": { correct: "1", explanation: "" },
+        "q01_94": { correct: "1", explanation: "" },
+        "q01_95": { correct: "1", explanation: "" },
+        "q01_96": { correct: ["CPU", "cpu"], explanation: "" },
+        "q01_97": { correct: ["2進数", "２進数"], explanation: "" },
+        "q01_98": { correct: ["OS", "os"], explanation: "" },
+        "q01_99": { correct: ["アプリケーションソフトウェア", "application software", "Application Software"], explanation: "" },
+        "q01_100": { correct: ["ハードウェアやソフトウェアを管理する", "ハードウェアを管理する", "ハードウェアの管理"], explanation: "" },
+    };
+
+    document.getElementById('btn-check').addEventListener('click', function() {
+        let score = 0;
+        let total = Object.keys(answerData).length;
+        const questionBlocks = document.querySelectorAll('.question-block');
+
+        questionBlocks.forEach(block => {
+            const radio = block.querySelector('input[type="radio"]');
+            const textInput = block.querySelector('textarea');
+            if (!radio && !textInput) return;
+
+            const questionName = radio ? radio.name : textInput.name;
+            const data = answerData[questionName];
+            if (!data) return;
+
+            const selectedOption = block.querySelector(`input[name="${questionName}"]:checked`);
+            let explanationDiv = block.querySelector('.explanation');
+            if (!explanationDiv) {
+                explanationDiv = document.createElement('div');
+                explanationDiv.className = 'explanation';
+                block.appendChild(explanationDiv);
+            }
+
+            
+            if (textInput) {
+
+                const userAnswer =
+                    textInput.value.trim().toUpperCase();
+
+                const answers =
+                    Array.isArray(data.correct)
+                    ? data.correct
+                    : [data.correct];
+
+                const isCorrect =
+                    answers.some(
+                        ans => ans.toUpperCase() === userAnswer);
+
+                 if (isCorrect) {
+
+                    explanationDiv.innerHTML =
+                         `<strong>正解！</strong><br>${data.explanation}`;
+
+                    explanationDiv.className =
+                        'explanation correct-ans';
+
+                   score++;
+
+                } else {
+
+                    explanationDiv.innerHTML =
+                         `<strong>不正解...</strong><br>
+                        正解は「${answers[0]}」です。<br>
+                        ${data.explanation}`;
+
+                    explanationDiv.className =
+                        'explanation wrong-ans';
+                }
+
+            }
+
+            else if (selectedOption) {
+                if (selectedOption.value === data.correct) {
+                    explanationDiv.innerHTML = `<strong>＝ 正解！</strong><br>${data.explanation}`;
+                    explanationDiv.className = 'explanation correct-ans';
+                    score++;
+                } else {
+                    const correctLabelText = block.querySelector(`input[name="${questionName}"][value="${data.correct}"]`).parentElement.textContent.trim();
+                    explanationDiv.innerHTML = `<strong>・不正解...</strong> 正解は「${correctLabelText}」です。<br>${data.explanation}`;
+                    explanationDiv.className = 'explanation wrong-ans';
+                }
+            } else {
+                const correctLabelText = block.querySelector(`input[name="${questionName}"][value="${data.correct}"]`).parentElement.textContent.trim();
+                explanationDiv.innerHTML = `<strong>＝ 未選択です。</strong> 正解は「${correctLabelText}」です。<br>${data.explanation}`;
+                explanationDiv.className = 'explanation wrong-ans';
+            }
+            explanationDiv.style.display = 'block';
+        });
+
+        alert(`答え合わせが完了しました！\n全 ${total} 問中、${score} 問 正解です。`);
+    });
+</script>
+
+</body>
+</html>
